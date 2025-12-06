@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #1d4444;
+
+}
+.currency-contanier{
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5) ;
+    backdrop-filter: blur(10px);
+    padding: 24px 30px;
+    text-align: center;
+
+}
+.currency-contanier h1{
+    font-size: 28px;
+    text-decoration: underline;
+    color: #202124;
+    margin-bottom: 40px;
+
+
+}
+.currency-contanier .input-contanier{
+    border: 2px solid #bbbbbd;
+    border-radius: 4px;
+    margin-block: 20px;
+}
+.currency-contanier .input-contanier input ,.currency-contanier .input-contanier select{
+    width: 150px;
+    outline: none;
+    border: none;
+    font-size: 20px;
+    padding: 8px;
+    overflow: hidden;
+}
+
+ .currency-contanier ,.input-contanier:focus-within{
+    border-color: #0056b3;
+}
+.currency-contanier .arrows{
+    transform: rotate(90deg);
+    font-size: 35px;
+
+}
+.currency-contanier .results{
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+/* responive  */
+@media (max-width:440px) {
+    .currency-contanier{
+        width: 80%;
+        margin: 0 auto;
+    }
+    .currency-contanier h1{
+        font-size: 22px;
+    }
+    .currency-contanier .input-contanier {
+        border: none;
+    }
+    .currency-contanier .input-contanier input ,.currency-contanier .input-contanier select{
+        border: 1px solid #ccc;
+        margin-block: 4px;
+        width: 100%;
+
+    }
+    
+
+    }
